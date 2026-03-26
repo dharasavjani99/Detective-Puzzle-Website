@@ -1,3 +1,8 @@
+* {
+    box-sizing: border-box;
+}
+
+
 body{
     background-image: url('into.jpeg');
     background-repeat: no-repeat;
@@ -42,15 +47,15 @@ h4{
 }
 
 .registration{
-    height : 300px;
-    width: 300px;
+    height : 350px;
+    width: 400px;
     border-radius: 30px;
     background-color: rgb(196, 164, 147);
     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
     margin-left: 20px;
     padding: 20px;
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    font-size: 30px;
+    font-size: 23px;
     font-weight: bold;
 }
 
@@ -64,7 +69,22 @@ img{
 
 p{
     color:rgb(16, 14, 14);
-    font-size: 30px;
+    font-size: 10px;
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 
 }
+
+.botton{
+    display: block;
+    width: 350px;
+    height: 70px;
+    background-color: rgb(104, 64, 35);
+    color: white;
+    text-align: center;
+    padding: 10px;
+    border-radius: 7px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 35px;
+    
+}
+
