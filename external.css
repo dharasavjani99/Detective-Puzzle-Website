@@ -1,3 +1,5 @@
+
+
 * {
     box-sizing: border-box;
 }
@@ -50,11 +52,11 @@ h4{
     height : 350px;
     width: 400px;
     border-radius: 30px;
-    background-color: rgb(196, 164, 147);
+    background-color: rgb(202, 183, 173);
     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
     margin-left: 20px;
     padding: 20px;
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-family: Courier New, Courier, monospace;
     font-size: 23px;
     font-weight: bold;
 }
@@ -87,4 +89,3 @@ p{
     font-size: 35px;
     
 }
-
