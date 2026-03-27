@@ -1,0 +1,119 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: -1;
+}
+
+/* Background similar to homepage */
+body {
+    background-image: url('login2.jpg'); /* use a dark mystery image */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/* Center container */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Form card */
+.form-box {
+    background-color: rgba(202, 183, 173, 0.9);
+    padding: 40px;
+    width: 400px;
+    border-radius: 25px;
+    border: 6px solid rgb(26, 22, 22);
+    box-shadow: 6px 6px 0px 0px rgb(87, 8, 8);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+/* Slight hover lift */
+.form-box:hover {
+    transform: scale(1.03);
+}
+
+/* Heading */
+.form-box h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+    color: rgb(158, 0, 0);
+}
+
+/* Subtitle */
+.subtitle {
+    font-size: 18px;
+    margin-bottom: 25px;
+    color: rgb(44, 3, 3);
+}
+
+/* Inputs */
+form input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: 3px solid rgb(26, 22, 22);
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* Input focus effect */
+form input:focus {
+    border-color: rgb(158, 0, 0);
+    box-shadow: 0 0 8px rgba(158, 0, 0, 0.5);
+}
+
+/* Button */
+form button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 15px;
+    background-color: rgb(104, 64, 35);
+    color: white;
+    font-size: 20px;
+    border-radius: 10px;
+    border: 4px solid rgb(26, 22, 22);
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 3px 3px 0px 0px rgb(94, 12, 12);
+}
+
+/* Button hover */
+form button:hover {
+    background-color: rgb(158, 0, 0);
+    transform: translateY(-3px);
+}
+
+/* Link */
+.link {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.link a {
+    color: rgb(158, 0, 0);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.link a:hover {
+    text-decoration: underline;
+}
