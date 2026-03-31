@@ -1,7 +1,70 @@
 <html>
     <head> 
-        <title> Login_Page </title>
+        <title> Register_Page </title>
         <link rel="stylesheet" href="login.css">
+        <script>
+            function signupUser(event){
+
+                event.preventDefault();
+
+                let email=document.getElementById("email").value;
+                let password=document.getElementById("password").value;
+                let confirm=document.getElementById("confirm").value;
+
+                if(password!==confirm){
+                    document.getElementById("signupError").innerText="Passwords do not match";
+                    return;
+                }
+
+                localStorage.setItem("userEmail",email);
+                localStorage.setItem("userPassword",password);
+
+                alert("Account created successfully");
+
+                window.location="login.html";
+
+            }
+            function validateForm() {
+                let name=document.getElementById("name");
+                let email=document.getElementById("email");
+                let pass=document.getElementById("pass");
+                let cpass=document.getElementById("cpass");
+
+                let emailPattern=/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+                let passPattern=/^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%?&])[A-Za-z\d@$!%?&]{8,}$/;
+                let cpassPattern=/^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%?&])[A-Za-z\d@$!%?&]{8,}$/;
+
+                if (name.value=="" ||email.value=="" || pass.value=="" || cpass.value==""){
+                    alert("Please fill in all fields correctly.");
+                    return false;
+                }
+                else if (!namePattern.test(name.value)){
+                    alert("Name must contain only uppercase letters and spaces.");
+                    return false;
+                }
+                else if (!emailPattern.test(email.value)){
+                    alert("Please enter a valid email address.");
+                    return false;
+                }
+                else if (!passPattern.test(pass.value)){
+                    alert("Password must be at least 8 characters long and include uppercase, lowercase, number, and special character.");
+                    return false;
+                }
+                else if (cpass.value!=pass.value){
+                    alert("Passwords do not match.");
+                    return false;
+                }
+                else if (!cpassPattern.test(cpass.value)){
+                    alert("Confirm Password must be at least 8 characters long and include uppercase, lowercase, number, and special character.");
+                    return false;
+                }
+                else{
+                    alert("Registration successful!");
+                    return true;
+                }
+
+            }
+        </script>
     </head>
 
     <body>
@@ -10,7 +73,7 @@
 
                 <h2>Register as Detective</h2>
                 <p class="subtitle">Verify your credentials to access the case files</p>
-                <form onsubmit="signupUser(event)">
+                <form onsubmit="signupUser(event)" onsubmit="validateForm()">
 
                     <input id="name" type="text" placeholder="Full Name" required>
                     <input id="email" type="email" placeholder="Email" required>
